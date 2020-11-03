@@ -1,0 +1,1 @@
+Application is based on C++ language to apply Dijkstra algorithm to compute the shortest route from point to point.
